@@ -173,7 +173,7 @@ Say current time ————- prints time
 Say current date ———— prints the date
 Other Built-in Abilities:
 
-Orgena supports over 120+ built-in abilities, including but **NOT LIMITED**to:
+Orgena supports over 120+ built-in abilities, including but **NOT LIMITED** to:
 
 All standard math, list, and string operations
 Advanced list manipulation (map, filter, reduce, unique, concat, sort, reverse, slice)
