@@ -1,4 +1,4 @@
-Welcome to the Orgena wiki!
+<h1>Welcome to the Orgena wiki!</h1>
 
 Orgena Wiki
 
@@ -48,26 +48,30 @@ Each command goes on its own line.
 Indentation is used for blocks (loops, functions).
 Example
 
-Code
-Say "Hello, world!"
-Remember name is "Alice"
-Variables
+(Some of the)Codes:
+
+Say "Hello, world!" ——————————————(prints “Hello, world!” to the console
+
+Remember name is "Alice" ———————-(saves a variable named “name” as “Alice”
+
+Variables:
 
 Store and use values with natural English:
 
-orgena
-Remember age is 23
-Say age
+
+Remember age is 23 ————— age variable is 23
+Say age ——————- prints 23
 Or:
 
-Code
+Code: —————- x var is 10
 x is 10
-Say x
-Lists
+Say x ——— prints 10
 
-Create and use lists:
+Lists:
 
-Code
+Create and use lists: ———- I think this place is easy to understand ⬇️
+
+Code:
 Add "apple" to fruits
 Add "banana" to fruits
 Show fruits
@@ -96,21 +100,24 @@ Index of 5 in numbers
 Length of names
 Control Flow
 
-If / Else
+If / Else:
 
-Code
+Code:
+
 If x is greater than 5, Say "Big" else Say "Small"
 If name is equal to "Alice", Say "Hello, Alice!"
 Repeat While (Loops)
 
-Code
+Code:
+
 Repeat while x is less than 5,
   Say x
   x is x plus 1
 End
 For Each (List Loop)
 
-Code
+Code:
+
 For each fruit in fruits,
   Say fruit
 End
@@ -118,7 +125,8 @@ Functions
 
 Define and call custom functions:
 
-Code
+Code:
+
 Define greet with who,
   Say "Hello, " plus who
 End
@@ -128,12 +136,13 @@ User Input
 
 Prompt the user:
 
-Code
+Code:
+
 Ask for name
 Say "Hello, " plus name
 Math & String Operations
 
-Math
+Math:
 
 Arithmetic: x is 3 plus 5, x is 10 minus 2, x is 4 times 2, x is 9 divided by 3
 Powers: Say power 2 8
@@ -145,7 +154,8 @@ Rounding: Say round 4.6, Say floor 5.7, Say ceil 5.2
 Trigonometry: Say sin 3.14, Say cos 0, Say tan 1
 Logarithms: Say log 100
 Exponents: Say exp 2
-Strings
+
+Strings:
 
 Uppercase "hello world"
 Lowercase "HELLO"
@@ -158,12 +168,12 @@ Starts with "Or" in "Orgena"
 Ends with "na" in "Orgena"
 Date & Time
 
-Say Now
-Say current time
-Say current date
-Other Built-in Abilities
+Say Now ———- prints current time, date
+Say current time ————- prints time
+Say current date ———— prints the date
+Other Built-in Abilities:
 
-Orgena supports over 120+ built-in abilities, including but not limited to:
+Orgena supports over 120+ built-in abilities, including but **NOT LIMITED**to:
 
 All standard math, list, and string operations
 Advanced list manipulation (map, filter, reduce, unique, concat, sort, reverse, slice)
@@ -181,11 +191,11 @@ Examples
 
 Hello World
 
-Code
+Code:
 Say "Hello, world!"
 Lists and Loops
 
-Code
+Code:
 Add "red" to colors
 Add "green" to colors
 Add "blue" to colors
@@ -194,12 +204,12 @@ For each c in colors,
 End
 Asking for Input
 
-Code
+Code:
 Ask for name
 Say "Hello, " plus name
 Math
 
-Code
+Code:
 x is 5
 y is 8
 Say x plus y
@@ -207,7 +217,7 @@ Say sqrt of y
 Say power 2 10
 Advanced List Operations
 
-Code
+Code:
 Add 1 to nums
 Add 2 to nums
 Add 3 to nums
@@ -230,10 +240,12 @@ Credits
 Created by [HPD666](https://github.com/HPD666) and contributors.
 Inspired by Scratch, Snap!, Python, and natural-language coding communities.
 
-License
+License:
 
 Orgena and Orgena-Web are released under the MIT License.
 See [LICENSE](https://github.com/HPD666/Orgena-Web/blob/main/LICENSE) for details.
 
 Happy scripting with Orgena!
-(Orgena will have more features soon)
+(Orgena will have more features soon)🔜 
+
+Please support us
