@@ -242,7 +242,7 @@ Inspired by Scratch, Snap!, Python, and natural-language coding communities.
 
 License:
 
-Orgena and Orgena-Web are released under the MIT License.
+Orgena and Orgena-Web are released under the Apache 2.0 License.
 See [LICENSE](https://github.com/HPD666/Orgena-Web/blob/main/LICENSE) for details.
 
 Happy scripting with Orgena!
